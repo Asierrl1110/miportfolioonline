@@ -1,4 +1,3 @@
-import React from 'react'
 import { experience as experiences } from '../data/portfolio'
 import './Experience.css'
 

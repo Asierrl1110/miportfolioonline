@@ -1,12 +1,7 @@
-import React from 'react'
 import fotoPersonal from '../assets/img/fotopersonal.jpg'
 import './Start.css'
 
 function Start() {
-
-  var goTo = (url) => {
-    window.open(url, "_blank");
-  }
 
   return (
     <section id="start" className="start">

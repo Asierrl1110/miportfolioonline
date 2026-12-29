@@ -1,4 +1,3 @@
-import React from 'react'
 import { education as educations } from '../data/portfolio'
 import './Education.css'
 

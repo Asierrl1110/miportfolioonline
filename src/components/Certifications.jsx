@@ -1,4 +1,3 @@
-import React from 'react'
 import { certifications } from '../data/portfolio';
 import './Certifications.css'
 
