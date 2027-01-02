@@ -1,7 +1,7 @@
 import brainboostClient from '../assets/img/brainboostclient.jpg'
 import brainboostServer from '../assets/img/brainboostserver.jpg'
 import cajaRegistradora from '../assets/img/cajaregistradora.jpg'
-import portfolioReactVite from '../assets/img/portfolio-react-vite.jpg'
+import portfolio from '../assets/img/portfolio.png'
 
 import java from '../assets/img/java.svg'
 import csharp from '../assets/img/csharp.png'
@@ -74,7 +74,7 @@ export const experience = [
 
 export const projects = [
     {
-        "image": portfolioReactVite,
+        "image": portfolio,
         "name": "Portfolio - React + Vite",
         "text": "Portfolio personal desarrollado con React + Vite para mostrar proyectos, experiencia, educación y habilidades de forma clara y moderna. Incluye secciones dinámicas, diseño responsive y un formulario de contacto integrado y funcional. El objetivo es presentar mi perfil como desarrollador de forma profesional y accesible.",
         "tecnologies": [
@@ -120,6 +120,22 @@ export const projects = [
 ]
 
 export const certifications = [
+    {
+        "name": "CRUD con Spring Boot, Spring Data JPA y Thymeleaf",
+        "organization": "OpenWebinars",
+        "expedition_date": "Dic. 2026",
+        "expiration_date": null,
+        "logo": openwebinarslogo,
+        "url": "https://openwebinars.net/cert/wlcV"
+    },
+    {
+        "name": "Introducción a Thymeleaf",
+        "organization": "OpenWebinars",
+        "expedition_date": "Dic. 2026",
+        "expiration_date": null,
+        "logo": openwebinarslogo,
+        "url": "https://openwebinars.net/cert/XVAU"
+    },
     {
         "name": "Máquinas de estado en Studio",
         "organization": "UiPath",
