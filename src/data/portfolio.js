@@ -54,20 +54,21 @@ export const experience = [
         "company": "Lutech - Sapimsa",
         "duration": "Feb. 2026 - Actualidad",
         "function-items": [
-            "Desarrollos ABAP con reports, clases, smartforms Y diccionario de datos en sistemas ECC",
-            "Mantenimiento desarrollos, formularios, adaptaciones estándar"
+            "Desarrollador SAP ABAP con sólida formación en lógica de programación y desarrollo de objetos en entornos SAP ECC y S/4HANA",
+            "Participo en la creación de evolutivos, mantenimiento de programas y adaptación de códigos a nuevos entornos y requisitos SAP",
+            "Tech Stack: ABAP, ABAP OO, Smartforms, SQL, SAP GUI"
         ]
     },
     {
-        "title": "Desarrollador ABAP Junior",
+        "title": "Estudiante en prácticas",
         "company": "Capgemini",
         "duration": "Abr. 2025 - Jun. 2025",
         "function-items": [
-            "Desarrollo de reports en lenguaje ABAP y ABAP OO",
-            "Trabajo con bases de datos mediante Open SQL",
-            "Visualización de datos mediante ALVs modernos",
-            "Creación de tablas y ayudas de búsqueda en diccionario de datos de un sistema ECC",
-            "Participación en un bootcamp de 3 semanas de formación básica en ABAP, UI5 y BTP"
+            "Desarrollo ABAP y ABAP OO: Creación de programas de prueba, ejercitación en lógica de negocio y programación orientada a objetos",
+            "Diccionario de Datos (SE11): Creación y gestión de objetos de base de datos, tablas transparentes, estructuras y ayudas de búsqueda",
+            "Consultas & Acceso a Datos: Prácticas de extracción y manipulación de datos mediante Open SQL",
+            "Reportes ALV: Desarrollo de ejercicios prácticos para la visualización de datos mediante ALV (ABAP List Viewer) modernos",
+            "Bootcamp de formación complementaria: Capacitación introductoria en ABAP, desarrollo de interfaces con SAP UI5 y conceptos fundamentales de SAP BTP"
         ]
     }
 ];
